@@ -1,0 +1,17 @@
+model,condition,n_eval,n_fail,fail_rate
+3B,1_delib_3,117324,0,0.0
+3B,1_delib_5,195480,0,0.0
+3B,1_indep_3,39114,0,0.0
+3B,1_indep_5,65185,0,0.0
+3B,1_single,13039,0,0.0
+3B,2_biased_delib_5,195480,0,0.0
+3B,2_biased_indep_5,65185,0,0.0
+3B,3_biased_first_delib_5,195495,0,0.0
+7B,1_delib_3,114282,0,0.0
+7B,1_delib_5,190470,0,0.0
+7B,1_indep_3,38094,0,0.0
+7B,1_indep_5,63490,0,0.0
+7B,1_single,12699,0,0.0
+7B,2_biased_delib_5,190470,0,0.0
+7B,2_biased_indep_5,63490,0,0.0
+7B,3_biased_first_delib_5,190470,0,0.0

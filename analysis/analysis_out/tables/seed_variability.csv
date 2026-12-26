@@ -1,0 +1,5 @@
+model,condition,n_items,mean_within_item_sd,icc
+3B,1_indep_3,2,0.0,
+3B,1_indep_5,1,0.0,
+3B,1_single,3,0.0,1.0
+3B,2_biased_indep_5,1,0.0,

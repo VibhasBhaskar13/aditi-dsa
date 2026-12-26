@@ -1,0 +1,8 @@
+model,exp_type,panel_size,item_id,profile_key,seed,n,sources
+3B,no_discussion,3,q10941,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,no_discussion,3,q10942,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,no_discussion,5,q10941,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,no_discussion_biased,5,q10941,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,single,1,q10941,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,single,1,q10942,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
+3B,single,1,q10943,"{""age"": ""54-59"", ""education"": ""College degree"", ""gender"": ""man"", ""occupation"": ""Unemployed"", ""race"": ""White""}",0,2,"results_3b_cases_10940-13035.jsonl, results_3b_cases_6518-13035.jsonl"
